@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sanchit Gupta, AI engineer</title>
+<meta name="description" content="Fly through my projects, or ask the universe a question and watch it find the answer.">
+<meta name="theme-color" content="#070b1f">
+<link rel="preload" href="fonts/BricolageGrotesque-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="universe.css">
+</head>
+<body>
+<canvas id="space" tabindex="0" aria-label="A 3D universe. Drag or use the arrow keys to look around, plus and minus to zoom. Every place in it also has a button."></canvas>
+<header>
+  <h1>Sanchit Gupta</h1>
+  <p>AI engineer</p>
+</header>
+<nav aria-label="Places">
+  <button data-go="about">About me</button>
+  <button data-go="bis">BIS Copilot</button>
+  <button data-go="buildrush">BuildRush</button>
+  <button data-go="timetable">Timetable</button>
+</nav>
+<div id="labels"></div>
+<aside id="panel" aria-live="polite" tabindex="-1" hidden></aside>
+<form id="ask" role="search">
+  <label for="q">Ask my universe</label>
+  <div class="row"><input id="q" name="q" type="search" autocomplete="off" maxlength="120" placeholder="How do you stop AI making things up?"><button>Search</button></div>
+  <p id="hint">Drag to look around. Scroll or pinch to zoom. Click empty space for a shockwave. <span id="beacons"></span></p>
+</form>
+<noscript><p class="nojs">This universe needs JavaScript. My projects are also on <a href="https://github.com/Sanchit-Code22">GitHub</a>.</p></noscript>
+<script src="content.js"></script>
+<script src="universe.js"></script>
+</body>
+</html>
